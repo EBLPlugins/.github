@@ -1,8 +1,8 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
-  - name: Assistenza giocatori EBLCraft
+  - name: Suggerimenti, segnalazioni e assistenza EBLCraft
     url: https://eblcraft.it/
-    about: Per domande sul network, account, acquisti e moderazione.
+    about: Utilizza i canali ufficiali della community sul nostro sito.
   - name: Segnalazioni di sicurezza
     url: https://github.com/EBLPlugins/.github/blob/main/SECURITY.md
     about: Consulta le istruzioni per segnalare una vulnerabilità in privato.

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="350" viewBox="0 0 1280 350" role="img" aria-labelledby="title desc">
+  <title id="title">EBLPlugins — Dietro le quinte di EBLCraft</title>
+  <desc id="desc">Banner blu scuro e arancione con motivi geometrici isometrici.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10171E"/><stop offset="1" stop-color="#182631"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#F5A347" stop-opacity=".22"/><stop offset="1" stop-color="#F5A347" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#F1DFBB"/><stop offset="1" stop-color="#F5A347"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#EDF4F8" stroke-opacity=".04"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1278" height="348" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="350" fill="url(#bg)"/>
+    <rect width="1280" height="350" fill="url(#grid)"/>
+    <ellipse cx="1060" cy="180" rx="390" ry="320" fill="url(#glow)"/>
+    <g fill="none" stroke="#F5A347" stroke-width="1.5" opacity=".22">
+      <path d="M848 38l76-44 76 44v88l-76 44-76-44z M848 38l76 44 76-44 M924 82v88"/>
+      <path d="M1104 216l90-52 90 52v104l-90 52-90-52z M1104 216l90 52 90-52 M1194 268v104"/>
+      <path d="M802 230l45-26 45 26v52l-45 26-45-26z M802 230l45 26 45-26 M847 256v52"/>
+    </g>
+    <g transform="translate(1050 174)">
+      <path d="M0-104 90-52 0 0-90-52Z" fill="#F5A347" opacity=".18"/>
+      <path d="M-90-52 0 0v104l-90-52Z" fill="#F5A347" opacity=".06"/>
+      <path d="M0 0 90-52v104L0 104Z" fill="#F5A347" opacity=".12"/>
+      <path d="M0-104 90-52v104L0 104l-90-52V-52Z M-90-52 0 0 90-52 M0 0v104" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-53-26-27-11-53 4 M53-26 27-11 53 4" stroke="#F1DFBB" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect x="66" y="54" width="244" height="32" rx="16" fill="#F5A347" fill-opacity=".12" stroke="#F5A347" stroke-opacity=".4"/>
+    <circle cx="86" cy="70" r="4.5" fill="#F5A347"/>
+    <text x="100" y="75" fill="#F1DFBB" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">EBLCRAFT NETWORK</text>
+    <text x="62" y="172" fill="#EDF4F8" font-family="Arial, sans-serif" font-size="89" font-weight="800" letter-spacing="-3">EBL<tspan fill="#F5A347">Plugins</tspan></text>
+    <text x="68" y="223" fill="#F1DFBB" font-family="Arial, sans-serif" font-size="30" font-weight="600">Dietro le quinte di EBLCraft.</text>
+    <text x="69" y="266" fill="#B8C8D4" font-family="Arial, sans-serif" font-size="19">Sviluppo software · Minecraft · Infrastruttura</text>
+    <rect x="69" y="302" width="90" height="4" rx="2" fill="#F5A347"/>
+    <rect x="167" y="302" width="26" height="4" rx="2" fill="#F5A347" opacity=".35"/>
+  </g>
+  <rect x="1" y="1" width="1278" height="348" rx="22" fill="none" stroke="#F5A347" stroke-opacity=".3" stroke-width="2"/>
+</svg>

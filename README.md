@@ -1,7 +1,11 @@
-# EBLPlugins · Documenti della community
+# EBLPlugins · Profilo dell'organizzazione
 
-Questo repository raccoglie il profilo pubblico di [EBLPlugins](https://github.com/EBLPlugins) e le linee guida comuni per contribuire ai progetti, ricevere assistenza e segnalare problemi di sicurezza.
+<a href="https://eblcraft.it/"><img src="profile/assets/banner.svg" width="100%" alt="EBLPlugins — Dietro le quinte di EBLCraft"></a>
 
-GitHub utilizza questi documenti come impostazioni predefinite nei repository dell'organizzazione che non dispongono di documenti equivalenti. Le istruzioni, le condizioni di licenza e i requisiti specifici di ogni progetto rimangono nei rispettivi repository.
+Questo repository contiene il [profilo pubblico di EBLPlugins](https://github.com/EBLPlugins) e i documenti comuni dell'organizzazione.
 
-Per informazioni sul network Minecraft, visita il [sito ufficiale di EBLCraft](https://eblcraft.it/).
+GitHub è utilizzato per lo sviluppo e la gestione tecnica dei progetti EBLCraft. Al momento non accettiamo contributi pubblici attraverso l'organizzazione.
+
+**Suggerimenti, segnalazioni e assistenza:** visita [eblcraft.it](https://eblcraft.it/), il punto di riferimento della community.
+
+Per le vulnerabilità consulta la [politica di sicurezza](SECURITY.md).

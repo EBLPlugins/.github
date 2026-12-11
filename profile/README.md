@@ -1,44 +1,53 @@
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/91494417?v=4" width="120" alt="Logo EBLPlugins">
-  <h1>EBLPlugins</h1>
-  <p><strong>Lo sviluppo software dietro EBLCraft.</strong></p>
-  <p>Plugin Minecraft · Librerie · Strumenti per il network</p>
-  <p>
-    <a href="https://eblcraft.it/">Sito ufficiale</a> ·
-    <a href="https://github.com/orgs/EBLPlugins/repositories?type=public">Repository pubblici</a>
-  </p>
+  <a href="https://eblcraft.it/">
+    <img src="https://raw.githubusercontent.com/EBLPlugins/.github/main/profile/assets/banner.svg" width="100%" alt="EBLPlugins — Dietro le quinte di EBLCraft">
+  </a>
+
+  <br><br>
+
+  <a href="https://eblcraft.it/"><img src="https://raw.githubusercontent.com/EBLPlugins/.github/main/profile/assets/website.svg" width="250" alt="Visita EBLCraft.it"></a>
 </div>
 
----
+## Il network, oltre il gioco
 
-## Chi siamo
+**EBLPlugins** è l'organizzazione di sviluppo di [EBLCraft](https://eblcraft.it/), il server Minecraft di ErenBlaze. Qui prende forma il software che rende possibile il network, dalle meccaniche di gioco agli strumenti utilizzati dallo staff.
 
-EBLPlugins è l'organizzazione dedicata allo sviluppo di software per **EBLCraft**, un network Minecraft italiano.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · Esperienza di gioco</h3>
+      Plugin, modalità e funzionalità progettate per il mondo di EBLCraft.
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · Network</h3>
+      Sistemi che collegano e coordinano i diversi server Minecraft.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · Sviluppo</h3>
+      Librerie, API e componenti condivisi tra i nostri progetti.
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Gestione</h3>
+      Strumenti e servizi dedicati alla gestione e all'evoluzione del network.
+    </td>
+  </tr>
+</table>
 
-Ci occupiamo di sviluppare e mantenere plugin, integrazioni per proxy, librerie condivise e strumenti per la gestione dei server e delle modalità di gioco.
+## Un progetto, una community
 
-## Cosa sviluppiamo
+Hai un'idea per una nuova funzionalità? Hai riscontrato un problema durante il gioco? Vuoi scoprire le novità del network?
 
-| Area | Descrizione |
-| --- | --- |
-| Plugin Minecraft | Funzionalità di gioco, strumenti amministrativi e integrazioni per i server. |
-| Infrastruttura del network | Comunicazione tra server, gestione delle modalità e automazione. |
-| Librerie e API | Componenti riutilizzabili e integrazioni tra progetti. |
-| Strumenti di gestione | Applicazioni e servizi a supporto del network. |
+Il punto di riferimento per la community è **[eblcraft.it](https://eblcraft.it/)**, dove trovi i canali ufficiali per suggerimenti, segnalazioni, assistenza e informazioni sul server.
 
-Una selezione dei nostri progetti e dei nostri contributi è disponibile pubblicamente su GitHub. La documentazione, la compatibilità, le release e le condizioni di utilizzo sono indicate nei singoli repository.
-
-## Partecipa
-
-- **Hai trovato un bug?** Apri una segnalazione nel repository interessato, se disponibile.
-- **Hai un'idea?** Proponila attraverso il sistema di issue del progetto.
-- **Vuoi contribuire?** Consulta le [linee guida per i contributi](https://github.com/EBLPlugins/.github/blob/main/CONTRIBUTING.md).
-- **Hai individuato una vulnerabilità?** Segui la [procedura di segnalazione privata](https://github.com/EBLPlugins/.github/blob/main/SECURITY.md).
-
-Per assistenza relativa al gioco, agli account o alla moderazione, visita il [sito di EBLCraft](https://eblcraft.it/).
+> [!NOTE]
+> GitHub è utilizzato per lo sviluppo e la gestione tecnica dei nostri progetti. Al momento non accettiamo contributi pubblici, richieste di funzionalità o segnalazioni ordinarie attraverso questa organizzazione.
 
 ---
 
 <div align="center">
-  <sub>EBLCraft non è affiliato a Mojang Studios o Microsoft.</sub>
+  <a href="https://eblcraft.it/"><strong>EBLCraft</strong></a>
+  <br>
+  <sub>Non affiliato a Mojang Studios o Microsoft.</sub>
 </div>
