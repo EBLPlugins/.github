@@ -1,0 +1,67 @@
+name: Segnalazione bug
+description: Segnala un malfunzionamento riproducibile del progetto.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cerca eventuali segnalazioni già aperte. Non utilizzare questo modulo per problemi di sicurezza o richieste di assistenza relative al gioco.
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrizione del problema
+      description: Spiega cosa succede e quali conseguenze ha.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versione del progetto
+      description: Indica la release, il numero di build o il commit.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Ambiente
+      description: Compila le informazioni applicabili al progetto.
+      placeholder: |
+        Versione Minecraft:
+        Piattaforma e versione:
+        Versione Java:
+        Sistema operativo:
+        Dipendenze rilevanti:
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Passaggi per riprodurre il problema
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento atteso
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log, screenshot e altre informazioni
+      description: Rimuovi credenziali, dati personali e informazioni riservate.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Prima di inviare
+      options:
+        - label: Ho verificato che non esistano segnalazioni duplicate.
+          required: true
+        - label: La segnalazione non contiene dati riservati né dettagli su vulnerabilità.
+          required: true

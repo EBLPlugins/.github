@@ -1,0 +1,38 @@
+name: Richiesta funzionalità
+description: Proponi una nuova funzionalità o un miglioramento.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Esigenza o problema
+      description: Spiega cosa vorresti ottenere e perché il comportamento attuale non è sufficiente.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Soluzione proposta
+      description: Descrivi il comportamento desiderato e a chi sarebbe utile.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative considerate
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Informazioni aggiuntive
+      description: Esempi, screenshot o requisiti di compatibilità.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Prima di inviare
+      options:
+        - label: Ho verificato che non esistano proposte duplicate.
+          required: true
